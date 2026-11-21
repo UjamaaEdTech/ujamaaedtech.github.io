@@ -9,3 +9,9 @@
 .visual-evidence{margin:28px 0 34px;}
 .visual-evidence img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:6px;}
 .visual-evidence figcaption{margin-top:9px;color:var(--muted);font-size:.88rem;line-height:1.5;}
+
+
+/* Fix card text contrast inside green sections */
+.darkgreen .card{color:var(--ink)}
+.darkgreen .card h3{color:var(--ink)}
+.darkgreen .card p{color:var(--muted)}
