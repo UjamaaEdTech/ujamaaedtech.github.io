@@ -37,15 +37,19 @@
     .cta-section{background:var(--rust);padding:5.5rem 6rem;display:grid;grid-template-columns:1fr auto;gap:4rem;align-items:center}.cta-section h2{font-family:'Cormorant Garamond',serif;font-size:clamp(2.2rem,3.5vw,3.4rem);font-weight:300;color:var(--white);line-height:1.15}.cta-section p{color:rgba(255,255,255,.7);margin-top:.7rem;max-width:700px}.btn-light{background:var(--white);color:var(--rust);padding:1.1rem 2.3rem;font-size:.82rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;text-decoration:none;border-radius:2px;white-space:nowrap}
     footer{background:var(--black);padding:3.5rem 6rem;display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:3rem;border-top:1px solid rgba(201,168,76,.15);color:var(--white)}.footer-logo{font-family:'Cormorant Garamond',serif;font-size:1.5rem;font-weight:600;margin-bottom:.7rem}.footer-logo span{color:var(--gold)}.footer-tagline{font-size:.86rem;color:rgba(245,242,238,.38);line-height:1.7;max-width:330px}.footer-col-title{font-size:.7rem;font-weight:600;letter-spacing:.15em;text-transform:uppercase;color:var(--gold);margin-bottom:1rem}.footer-links{list-style:none;display:flex;flex-direction:column;gap:.55rem}.footer-links a{font-size:.86rem;color:rgba(245,242,238,.48);text-decoration:none}.footer-links a:hover{color:var(--gold)}.footer-bottom{background:var(--black);padding:1.3rem 6rem;border-top:1px solid rgba(255,255,255,.05);display:flex;justify-content:space-between;gap:1rem}.footer-bottom p{font-size:.72rem;color:rgba(245,242,238,.25)}
     @media(max-width:900px){nav{padding:1rem 2rem}.nav-links{gap:1rem}.hero{grid-template-columns:1fr}.hero-right{display:none}.hero-left{padding:5rem 2rem 4rem}section{padding:5rem 2rem}.ecosystem-head,.feature-grid,.why-grid,.audience-grid{grid-template-columns:1fr;gap:3rem}.ecosystem-grid,.services-grid,.proof-grid{grid-template-columns:1fr}.model-grid{grid-template-columns:1fr}.model-card{border-right:0;border-bottom:1px solid rgba(0,0,0,.1)}.model-card:last-child{border-bottom:0}.approach-steps{grid-template-columns:1fr 1fr}.cta-section{grid-template-columns:1fr;padding:4rem 2rem}footer{grid-template-columns:1fr;padding:3rem 2rem}.footer-bottom{padding:1.2rem 2rem;flex-direction:column}.proof-heading{flex-direction:column;align-items:flex-start}}
-    @media(max-width:620px){.nav-links{display:none}.hero h1{font-size:clamp(3rem,14vw,4.4rem)}.feature-list,.why-cards,.approach-steps{grid-template-columns:1fr}.hero-actions{flex-direction:column;align-items:flex-start}}
+    .nav-toggle{display:none;background:transparent;border:1px solid rgba(201,168,76,.45);padding:.65rem;cursor:pointer;border-radius:2px}.nav-toggle span{display:block;width:22px;height:2px;background:var(--black);margin:4px 0;transition:transform .2s,opacity .2s}
+    .proof-card-image{background:#f5f2ee;min-height:170px;display:flex;align-items:center;justify-content:center;padding:12px 16px}.proof-card-image img{display:block;width:100%;height:170px;object-fit:contain}
+    @media(max-width:620px){nav{padding:1rem 1.25rem;flex-wrap:wrap}.nav-toggle{display:block}.nav-links{display:none;flex:0 0 100%;flex-direction:column;align-items:stretch;gap:0;padding:.5rem 0 0}.nav-links.is-open{display:flex}.nav-links li{border-top:1px solid rgba(201,168,76,.18)}.nav-links a{display:block;padding:.85rem .25rem;font-size:.82rem}.nav-links .nav-cta{display:inline-block;margin-top:.45rem;padding:.75rem 1rem}.hero h1{font-size:clamp(3rem,14vw,4.4rem)}.feature-list,.why-cards,.approach-steps{grid-template-columns:1fr}.hero-actions{flex-direction:column;align-items:flex-start}.proof-card-image,.proof-card-image img{height:150px;min-height:150px}}
   </style>
 </head>
 <body>
-  <nav>
-    <a href="#" class="nav-logo">Ujamaa <span>Enterprises Global</span></a>
-    <ul class="nav-links">
+  <nav aria-label="Main navigation">
+    <a href="/" class="nav-logo">Ujamaa <span>Enterprises Global</span></a>
+    <button class="nav-toggle" type="button" aria-controls="primary-navigation" aria-expanded="false" aria-label="Open navigation"><span></span><span></span><span></span></button>
+    <ul class="nav-links" id="primary-navigation">
       <li><a href="#ecosystem">Our Ecosystem</a></li>
       <li><a href="#edtech">Ujamaa EdTech</a></li>
+      <li><a href="https://ujamaaenterprisesglobal.com/ujamaa-agritech">Ujamaa AgriTech</a></li>
       <li><a href="#empower-her">E.M.P.O.W.E.R. Her™</a></li>
       <li><a href="#work">Our Work</a></li>
       <li><a href="erika_portfolio.html">Expertise</a></li>
@@ -89,9 +93,9 @@
           <div class="num">01</div><h3>Ujamaa EdTech</h3>
           <p>Learning, workforce development, curriculum, digital learning, technology solutions, and practical AI literacy.</p><span class="link">Explore EdTech →</span>
         </a>
-        <a class="ecosystem-card" href="#future">
+        <a class="ecosystem-card" href="https://ujamaaenterprisesglobal.com/ujamaa-agritech">
           <div class="num">02</div><h3>Ujamaa AgriTech</h3>
-          <p>Agriculture, STEM, smart farming, regenerative systems, and technology-enabled pathways for future-ready communities.</p><span class="link">Explore the pathway →</span>
+          <p>Agriculture, STEM, smart farming, regenerative systems, and technology-enabled pathways for future-ready communities.</p><span class="link">Explore Ujamaa AgriTech →</span>
         </a>
         <a class="ecosystem-card" href="#empower-her">
           <div class="num">03</div><h3>E.M.P.O.W.E.R. Her™</h3>
@@ -189,9 +193,9 @@
         <a href="erika_portfolio.html" class="btn-secondary">View Full Portfolio →</a>
       </div>
       <div class="proof-grid">
-        <a class="proof-card" href="intro-to-coding.html"><div class="proof-card-top"><span>Curriculum · Digital Learning</span><span>01</span></div><div class="proof-card-body"><h3>Intro to Coding</h3><p>A primary-level coding learning experience designed around sequencing, algorithms, activities, and hands-on practice.</p><span class="proof-link">Explore the work →</span></div></a>
-        <a class="proof-card" href="primary-digital-technology.html"><div class="proof-card-top"><span>Curriculum Development</span><span>02</span></div><div class="proof-card-body"><h3>Primary School Digital Technology</h3><p>A structured digital technology curriculum translating technical concepts into age-appropriate learning experiences.</p><span class="proof-link">Explore the work →</span></div></a>
-        <a class="proof-card" href="junior-high-ib-style.html"><div class="proof-card-top"><span>Curriculum · Learning Design</span><span>03</span></div><div class="proof-card-body"><h3>Jr. High School IB-Style Curriculum</h3><p>A learning architecture integrating subject content with inquiry, learner development, and transferable skills.</p><span class="proof-link">Explore the work →</span></div></a>
+        <a class="proof-card" href="intro-to-coding.html"><div class="proof-card-top"><span>Curriculum · Digital Learning</span><span>01</span></div><div class="proof-card-image"><img src="assets/01_intro-coding_progression_CORRECTED.png" alt="Intro to Coding sequencing and algorithm progression" loading="lazy"></div><div class="proof-card-body"><h3>Intro to Coding</h3><p>A primary-level coding learning experience designed around sequencing, algorithms, activities, and hands-on practice.</p><span class="proof-link">Explore the work →</span></div></a>
+        <a class="proof-card" href="primary-digital-technology.html"><div class="proof-card-top"><span>Curriculum Development</span><span>02</span></div><div class="proof-card-image"><img src="assets/04_primary-digital_basic1-6-architecture_FIXED.png" alt="Primary School Digital Technology curriculum architecture for Basic 1 through Basic 6" loading="lazy"></div><div class="proof-card-body"><h3>Primary School Digital Technology</h3><p>A structured digital technology curriculum translating technical concepts into age-appropriate learning experiences.</p><span class="proof-link">Explore the work →</span></div></a>
+        <a class="proof-card" href="junior-high-ib-style.html"><div class="proof-card-top"><span>Curriculum · Learning Design</span><span>03</span></div><div class="proof-card-image"><img src="assets/09_jhs-assessment_capstone-system_FIXED.png" alt="Junior high curriculum assessment and capstone system" loading="lazy"></div><div class="proof-card-body"><h3>Jr. High School IB-Style Curriculum</h3><p>A learning architecture integrating subject content with inquiry, learner development, and transferable skills.</p><span class="proof-link">Explore the work →</span></div></a>
       </div>
     </section>
 
@@ -235,5 +239,26 @@
     <div><div class="footer-col-title">Connect</div><ul class="footer-links"><li><a href="mailto:AsamoahUET@gmail.com">AsamoahUET@gmail.com</a></li><li><a href="tel:+18045497707">+1 804-549-7707</a></li><li><a href="https://www.linkedin.com/in/erika-asamoah" target="_blank" rel="noopener noreferrer">LinkedIn</a></li></ul></div>
   </footer>
   <div class="footer-bottom"><p>© 2026 Ujamaa Enterprises Global. All rights reserved.</p><p>Education · Technology · Workforce · Entrepreneurship · Leadership · Innovation</p></div>
+
+  <script>
+    (function () {
+      const toggle = document.querySelector('.nav-toggle');
+      const menu = document.getElementById('primary-navigation');
+      if (!toggle || !menu) return;
+      toggle.addEventListener('click', function () {
+        const expanded = toggle.getAttribute('aria-expanded') === 'true';
+        toggle.setAttribute('aria-expanded', String(!expanded));
+        toggle.setAttribute('aria-label', expanded ? 'Open navigation' : 'Close navigation');
+        menu.classList.toggle('is-open', !expanded);
+      });
+      menu.addEventListener('click', function (event) {
+        if (event.target.closest('a')) {
+          menu.classList.remove('is-open');
+          toggle.setAttribute('aria-expanded', 'false');
+          toggle.setAttribute('aria-label', 'Open navigation');
+        }
+      });
+    }());
+  </script>
 </body>
 </html>
