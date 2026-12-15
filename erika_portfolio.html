@@ -588,11 +588,95 @@
     nav { padding: 0 24px; }
     .nav-links { gap: 20px; }
   }
+  .nav-toggle {
+    display: none;
+    border: 0;
+    background: transparent;
+    padding: 8px;
+    cursor: pointer;
+  }
+  .nav-toggle span {
+    display: block;
+    width: 23px;
+    height: 2px;
+    margin: 5px 0;
+    background: var(--forest);
+    transition: transform 0.2s, opacity 0.2s;
+  }
+
+  .section-cta {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    flex-wrap: wrap;
+    margin-top: 36px;
+    padding: 24px 28px;
+    background: var(--forest-pale);
+    border-left: 3px solid var(--forest);
+  }
+  .section-cta p {
+    color: var(--forest);
+    font-family: 'Lora', serif;
+    font-size: 16px;
+  }
+  .section-cta .hero-cta { padding: 13px 22px; }
+
   @media (max-width: 600px) {
+    nav { height: 60px; padding: 0 20px; }
+    .nav-brand { font-size: 16px; }
+    .nav-toggle { display: block; }
+    .nav-links {
+      display: none;
+      position: absolute;
+      top: 60px;
+      left: 0;
+      right: 0;
+      flex-direction: column;
+      gap: 0;
+      padding: 8px 22px 16px;
+      background: rgba(246,242,235,0.98);
+      border-bottom: 1px solid var(--border);
+      box-shadow: 0 12px 24px rgba(26,22,18,0.08);
+    }
+    .nav-links.open { display: flex; }
+    .nav-links li { padding: 10px 0; }
+    .nav-links a { display: block; font-size: 12px; }
+    .hero {
+      min-height: 0;
+      grid-template-columns: 1fr;
+      overflow: visible;
+      padding-top: 60px;
+    }
+    .hero-left { padding: 52px 24px 44px; }
+    .hero-tag { font-size: 9px; letter-spacing: 2px; margin-bottom: 22px; }
+    h1 { font-size: clamp(40px, 12vw, 54px); }
+    .hero-tagline { font-size: 16px; margin: 16px 0 26px; }
+    .hero-credentials { margin-bottom: 30px; }
+    .cred-item { align-items: flex-start; font-size: 13px; line-height: 1.5; }
+    .hero-cta { padding: 14px 22px; font-size: 12px; }
+    .hero-right { height: auto; padding: 40px 24px; }
+    .stat-grid { grid-template-columns: 1fr 1fr; }
+    .stat-box { padding: 22px 16px; }
+    .stat-number { font-size: 34px; }
+    section { padding: 56px 22px; }
+    .section-header { gap: 16px; margin-bottom: 32px; }
+    .section-num { font-size: 48px; }
     .method-steps { grid-template-columns: 1fr 1fr; }
     .services-grid { grid-template-columns: 1fr; }
-    section { padding: 60px 24px; }
-    .stat-grid { grid-template-columns: 1fr 1fr; }
+    .skills-layout { grid-template-columns: 1fr; gap: 28px; }
+    .case-grid { grid-template-columns: minmax(0, 1fr); }
+    .case-card, .service-card { padding: 30px 24px; }
+    .cta-section { padding: 64px 22px; }
+    .cta-sub { font-size: 15px; }
+    .section-cta { align-items: flex-start; flex-direction: column; padding: 22px; }
+  }
+
+  @media (max-width: 360px) {
+    .hero-left { padding-left: 18px; padding-right: 18px; }
+    section { padding-left: 18px; padding-right: 18px; }
+    .method-steps { grid-template-columns: 1fr; }
+    .stat-box { padding: 18px 12px; }
   }
 </style>
 </head>
@@ -601,7 +685,10 @@
 <!-- NAV -->
 <nav>
   <div class="nav-brand">Erika Asamoah</div>
-  <ul class="nav-links">
+  <button class="nav-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="portfolio-nav">
+    <span></span><span></span><span></span>
+  </button>
+  <ul class="nav-links" id="portfolio-nav">
     <li><a href="#work">Work</a></li>
     <li><a href="#skills">Skills</a></li>
     <li><a href="#process">Process</a></li>
@@ -854,6 +941,10 @@
       <div class="service-price">$65–$85/hr · Defined consulting engagements available</div>
     </div>
   </div>
+  <div class="section-cta reveal">
+    <p>Have a presentation, workshop, or training project in mind?</p>
+    <a href="#contact" class="hero-cta">Discuss Your Project <span class="hero-cta-arrow">→</span></a>
+  </div>
 </section>
 
 
@@ -902,6 +993,24 @@
 </footer>
 
 <script>
+  // Mobile navigation
+  const navToggle = document.querySelector('.nav-toggle');
+  const navLinks = document.querySelector('.nav-links');
+  if (navToggle && navLinks) {
+    navToggle.addEventListener('click', () => {
+      const isOpen = navLinks.classList.toggle('open');
+      navToggle.setAttribute('aria-expanded', String(isOpen));
+      navToggle.setAttribute('aria-label', isOpen ? 'Close navigation menu' : 'Open navigation menu');
+    });
+    navLinks.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        navLinks.classList.remove('open');
+        navToggle.setAttribute('aria-expanded', 'false');
+        navToggle.setAttribute('aria-label', 'Open navigation menu');
+      });
+    });
+  }
+
   // Scroll reveal
   const observer = new IntersectionObserver((entries) => {
     entries.forEach((entry, i) => {
