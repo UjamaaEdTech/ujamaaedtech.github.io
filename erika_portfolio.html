@@ -504,11 +504,56 @@
     margin-bottom: 20px;
   }
   .service-price {
-    font-size: 13px;
-    font-weight: 500;
-    color: var(--forest-mid);
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--forest);
     border-top: 1px solid var(--border);
     padding-top: 16px;
+    line-height: 1.5;
+  }
+  .service-fit {
+    margin: 0 0 18px;
+    padding: 12px 14px;
+    background: var(--forest-pale);
+    border-left: 3px solid var(--forest-mid);
+    color: var(--forest);
+    font-size: 13px;
+    line-height: 1.55;
+  }
+  .service-fit strong {
+    display: block;
+    margin-bottom: 3px;
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 1.4px;
+    text-transform: uppercase;
+  }
+  .service-action {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 44px;
+    margin-top: 18px;
+    padding: 11px 16px;
+    background: var(--forest);
+    color: #fff;
+    text-decoration: none;
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: 1.1px;
+    text-transform: uppercase;
+    border-radius: 2px;
+    transition: background 0.2s, transform 0.2s;
+  }
+  .service-action:hover {
+    background: var(--forest-mid);
+    transform: translateY(-2px);
+  }
+  .package-scope {
+    margin-top: 10px;
+    color: var(--muted);
+    font-size: 12px;
+    line-height: 1.6;
   }
 
   /* ── CTA ── */
@@ -675,6 +720,9 @@
     .section-num { font-size: 48px; }
     .method-steps { grid-template-columns: 1fr 1fr; }
     .services-grid { grid-template-columns: 1fr; }
+    .service-card { padding: 28px 22px; }
+    .service-action { display: flex; width: 100%; min-height: 48px; }
+    .service-fit { font-size: 13px; }
     .skills-layout { grid-template-columns: 1fr; gap: 28px; }
     .case-grid { grid-template-columns: minmax(0, 1fr); }
     .case-card, .service-card { padding: 30px 24px; }
@@ -768,36 +816,48 @@
       <div class="service-title">AI Literacy Training</div>
       <div class="service-desc">I develop practical AI literacy training that helps educators, professionals, and organizational teams understand generative AI, strengthen their prompting skills, and apply AI tools responsibly. Training can include customized workshops, guided exercises, demonstrations, and tailored learning resources.</div>
       <div class="service-price">$250 introductory session · Customized packages from $997</div>
+      <div class="service-fit"><strong>Best for</strong>teams and educators seeking practical, responsible ways to use generative AI.</div>
+      <a class="service-action" href="mailto:AsamoahUET@gmail.com?subject=Project%20inquiry%3A%20AI%20Literacy%20Training">Inquire about this service →</a>
     </div>
     <div class="service-card reveal">
       <div class="service-icon">📐</div>
       <div class="service-title">Curriculum Development</div>
       <div class="service-desc">I design structured educational and training programs that connect learning objectives, instructional content, activities, and assessments. Deliverables may include curriculum frameworks, scope and sequence documents, lesson plans, instructional materials, and assessment resources.</div>
       <div class="service-price">From $1,500 · Defined curriculum project or phase</div>
+      <div class="service-fit"><strong>Best for</strong>schools and organizations building or revising a defined learning program.</div>
+      <a class="service-action" href="mailto:AsamoahUET@gmail.com?subject=Project%20inquiry%3A%20Curriculum%20Development">Inquire about this service →</a>
     </div>
     <div class="service-card reveal">
       <div class="service-icon">💻</div>
       <div class="service-title">eLearning Development</div>
       <div class="service-desc">I design and develop digital learning experiences that transform instructional content into structured, interactive learning modules. Services include instructional storyboarding, screen-level content design, knowledge checks, scenario-based activities, and interactive development using Articulate Storyline 3.</div>
       <div class="service-price">From $2,000 · Defined module project; multi-module courses quoted separately</div>
+      <div class="service-fit"><strong>Best for</strong>teams turning approved instructional content into interactive online learning.</div>
+      <a class="service-action" href="mailto:AsamoahUET@gmail.com?subject=Project%20inquiry%3A%20eLearning%20Development">Inquire about this service →</a>
     </div>
     <div class="service-card reveal">
       <div class="service-icon">📝</div>
       <div class="service-title">Technical Writing &amp; Documentation</div>
       <div class="service-desc">I develop clear, organized documentation that helps people understand processes, complete tasks, and use information consistently. Deliverables include training manuals, standard operating procedures, process documentation, instructional guides, and user-facing reference materials.</div>
       <div class="service-price">$50–$65/hr · Fixed project quotes available</div>
+      <div class="service-fit"><strong>Best for</strong>organizations that need clearer procedures, training guides, or user documentation.</div>
+      <a class="service-action" href="mailto:AsamoahUET@gmail.com?subject=Project%20inquiry%3A%20Technical%20Writing%20%26%20Documentation">Inquire about this service →</a>
     </div>
     <div class="service-card reveal">
       <div class="service-icon">🌍</div>
       <div class="service-title">Workforce Development &amp; Training Design</div>
       <div class="service-desc">I develop structured workforce learning programs that help organizations organize professional development, technical education, and skills-based training. Services include learning pathways, competency frameworks, training materials, instructional resources, and facilitator guides.</div>
       <div class="service-price">From $3,000 · Defined program-design engagement</div>
+      <div class="service-fit"><strong>Best for</strong>organizations planning structured employee development or skills-based training.</div>
+      <a class="service-action" href="mailto:AsamoahUET@gmail.com?subject=Project%20inquiry%3A%20Workforce%20Development%20%26%20Training%20Design">Inquire about this service →</a>
     </div>
     <div class="service-card reveal">
       <div class="service-icon">🤝</div>
       <div class="service-title">Educational Technology Consulting</div>
       <div class="service-desc">I help educational institutions and organizations make informed decisions about learning technologies, digital learning environments, and instructional systems. Services include learning technology reviews, LMS recommendations, technology integration planning, and instructional design strategy.</div>
       <div class="service-price">$65–$85/hr · Defined consulting engagements available</div>
+      <div class="service-fit"><strong>Best for</strong>schools and organizations evaluating learning technologies or planning implementation.</div>
+      <a class="service-action" href="mailto:AsamoahUET@gmail.com?subject=Project%20inquiry%3A%20Educational%20Technology%20Consulting">Inquire about this service →</a>
     </div>
   </div>
   <div class="section-cta reveal">
@@ -820,20 +880,29 @@
     <div class="service-card reveal">
       <div class="service-title">Training Materials Development</div>
       <div class="service-price">Starting at $350</div>
+      <div class="service-fit"><strong>Best for</strong>teams that need an existing training document organized into a polished, usable guide or manual.</div>
       <div class="service-desc">One professionally structured training guide or manual; organization and refinement of supplied content; instructional organization where appropriate; clear formatting; and one revision round.</div>
       <div class="service-desc"><strong>Typical turnaround:</strong> 5–7 business days after complete materials are received.</div>
+      <p class="package-scope">Scope: one guide or manual, supplied source content, and one revision round.</p>
+      <a class="service-action" href="mailto:AsamoahUET@gmail.com?subject=Package%20inquiry%3A%20Training%20Materials%20Development">Inquire about this package →</a>
     </div>
     <div class="service-card reveal">
       <div class="service-title">Course &amp; Curriculum Development</div>
       <div class="service-price">Starting at $750</div>
+      <div class="service-fit"><strong>Best for</strong>organizations that need a defined course or curriculum section structured before development.</div>
       <div class="service-desc">One defined course or curriculum section; learning objectives; instructional content structure; lesson or module outline; recommended learning activities; assessment or knowledge-check plan; and one revision round.</div>
       <div class="service-desc"><strong>Typical turnaround:</strong> 7–10 business days for a defined, content-ready project.</div>
+      <p class="package-scope">Scope: one defined course or curriculum section, based on supplied project requirements, and one revision round.</p>
+      <a class="service-action" href="mailto:AsamoahUET@gmail.com?subject=Package%20inquiry%3A%20Course%20and%20Curriculum%20Development">Inquire about this package →</a>
     </div>
     <div class="service-card reveal">
       <div class="service-title">Presentation &amp; Workshop Development</div>
       <div class="service-price">Starting at $250</div>
+      <div class="service-fit"><strong>Best for</strong>presenters and facilitators who have source content and need a clearer, more engaging presentation.</div>
       <div class="service-desc">One presentation of up to 15 slides using client-provided content; improved instructional flow; clearer slide messaging and visual hierarchy; suggested audience engagement activities; and one revision round.</div>
       <div class="service-desc"><strong>Typical turnaround:</strong> 3–5 business days after complete materials are received.</div>
+      <p class="package-scope">Scope: one presentation of up to 15 slides, client-provided content, and one revision round.</p>
+      <a class="service-action" href="mailto:AsamoahUET@gmail.com?subject=Package%20inquiry%3A%20Presentation%20and%20Workshop%20Development">Inquire about this package →</a>
     </div>
   </div>
   <p style="max-width:760px; margin:28px 0 0; color:var(--muted); font-size:13px;">Client supplies source content, audience details, and project requirements. Additional research, extensive content creation, extra revisions, rush delivery, and larger projects are scoped and quoted separately. Complete courses, eLearning modules, multi-session workshops, and broader workforce programs receive custom proposals.</p>
