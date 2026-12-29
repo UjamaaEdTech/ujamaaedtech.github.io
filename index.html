@@ -294,7 +294,7 @@
         const data=new FormData(inquiryForm);
         const fields=['name','email','organization','project','timeline','budget','details'];
         const labels={name:'Name',email:'Work email',organization:'Organization',project:'Project type',timeline:'Desired timeline',budget:'Estimated budget',details:'Project details'};
-        const body=fields.map(key=>labels[key]+': '+(data.get(key)||'Not specified')).join('\\n\\n');
+        const body=fields.map(key=>labels[key]+': '+(data.get(key)||'Not specified')).join('\n\n');
         const subject='Ujamaa Project Discussion — '+(data.get('organization')||data.get('name'));
         const mailto='mailto:AsamoahUET@gmail.com?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body);
         document.getElementById('form-status').textContent='Your email application should open with the inquiry prepared. Review the details and send when ready.';
